@@ -1,0 +1,750 @@
+{
+  "id": "1782289070008",
+  "date": "2026-06-24T08:17:50.008Z",
+  "report": {
+    "extractedInfo": {
+      "name": "SANJANA M RAIKAR",
+      "education": [
+        {
+          "degree": "B.E. in Information Science and Engineering",
+          "institution": "Acharya Institute of Technology",
+          "year": "2026 (Expected)",
+          "score": "9.12 CGPA"
+        },
+        {
+          "degree": "Pre-University",
+          "institution": "Jnana Sagara Pu College Davangere",
+          "year": "2022",
+          "score": "97%"
+        },
+        {
+          "degree": "SSLC (10th)",
+          "institution": "St Pauls Convent Davangere",
+          "year": "2019",
+          "score": "89.76%"
+        }
+      ],
+      "technicalSkills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Data Analysis",
+        "Data Cleaning",
+        "Data Visualization",
+        "C",
+        "Java",
+        "React",
+        "Django",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "MERN",
+        "Git",
+        "Github",
+        "PowerBI",
+        "Tableau",
+        "MySQL",
+        "MongoDB",
+        "Blockchain",
+        "Facial Recognition",
+        "GPS"
+      ],
+      "softSkills": [
+        "Effective Communication",
+        "Quick Learner",
+        "Detail-oriented",
+        "Analytical",
+        "Problem-solving",
+        "Discipline",
+        "Leadership",
+        "Teamwork",
+        "Continuous Learning",
+        "Passion"
+      ],
+      "programmingLanguages": [
+        "C",
+        "Java",
+        "Python",
+        "SQL",
+        "JavaScript"
+      ],
+      "frameworks": [
+        "React",
+        "Django",
+        "Express.js"
+      ],
+      "libraries": [
+        "Node.js"
+      ],
+      "databases": [
+        "MySQL",
+        "MongoDB"
+      ],
+      "cloudTechnologies": [
+        "Google Cloud"
+      ],
+      "devopsTools": [
+        "Git",
+        "Github"
+      ],
+      "certifications": [
+        "LinkedIn Certifications on Frontend Development",
+        "LinkedIn Certifications on Full Stack Development",
+        "Google Cloud Skill Badge",
+        "Coursera Certification on Defensive Python",
+        "NCC Training with certification"
+      ],
+      "projects": [
+        {
+          "title": "Smart Waste Management System",
+          "description": "Developed a smart waste management solution with GPS-enabled vehicle tracking to optimize collection routes and improve operational efficiency. The system tracks garbage collection vehicles in real time using GPS and displays their location on a map, improving route management, waste collection efficiency, and monitoring.",
+          "technologies": [
+            "GPS",
+            "Mapping (implied)",
+            "Optimization Algorithms (implied)"
+          ]
+        },
+        {
+          "title": "Blockchain Enabled Secure E-Voting System using Facial Authentication (Major Project)",
+          "description": "Currently building a secure and transparent e-voting platform using blockchain technology to ensure tamper-proof digital elections. It utilizes facial recognition for voter identity verification and blockchain to immutably store votes.",
+          "technologies": [
+            "Blockchain",
+            "Facial Authentication"
+          ]
+        }
+      ],
+      "experience": [
+        {
+          "role": "Web Development Intern",
+          "company": "Codesoft",
+          "duration": "N/A (Dates Missing)",
+          "description": "Participated in a web development internship, gaining practical experience in web technologies. Likely involved in tasks using HTML, CSS, JavaScript, and potentially frameworks like React or Django based on listed skills."
+        }
+      ]
+    },
+    "skillIntelligence": {
+      "frontend": 70,
+      "backend": 65,
+      "database": 60,
+      "devops": 20,
+      "cloud": 30,
+      "dataScience": 80,
+      "mobile": 0
+    },
+    "rolePrediction": [
+      {
+        "role": "Junior Data Analyst",
+        "matchScore": 90,
+        "whyFits": "Explicitly stated career interest in the summary, strong foundation in Python, SQL, Excel, PowerBI, Tableau, and data analysis techniques. Projects demonstrate analytical thinking.",
+        "matchingSkills": [
+          "Python",
+          "SQL",
+          "Excel",
+          "Data Analysis",
+          "Data Cleaning",
+          "Data Visualization",
+          "PowerBI",
+          "Tableau",
+          "Analytical"
+        ],
+        "missingSkills": [
+          "Advanced Statistics",
+          "Machine Learning Algorithms (e.g., Scikit-learn)",
+          "Cloud Data Services (e.g., BigQuery, S3)",
+          "ETL processes"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Junior Web Developer (Frontend Focus)",
+        "matchScore": 75,
+        "whyFits": "Solid skills in HTML, CSS, JavaScript, React, and a LinkedIn certification in Frontend Development. Project experience in web-related solutions.",
+        "matchingSkills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Git",
+          "Github",
+          "Frontend Development Certification"
+        ],
+        "missingSkills": [
+          "Advanced JavaScript Concepts (e.g., testing, performance)",
+          "State Management Libraries (e.g., Redux)",
+          "UI/UX Design Principles",
+          "Browser APIs"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Business Intelligence Analyst",
+        "matchScore": 80,
+        "whyFits": "Strong proficiency in PowerBI, Tableau, SQL, and data visualization, coupled with analytical skills, makes this a natural fit for reporting and dashboard creation.",
+        "matchingSkills": [
+          "PowerBI",
+          "Tableau",
+          "SQL",
+          "Data Visualization",
+          "Data Analysis",
+          "Analytical",
+          "Excel"
+        ],
+        "missingSkills": [
+          "Data Warehousing Concepts",
+          "ETL Tools (e.g., SSIS)",
+          "Advanced Dashboard Design",
+          "Business Domain Knowledge"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Junior Full Stack Developer",
+        "matchScore": 70,
+        "whyFits": "Has skills across frontend (React, JS, HTML, CSS) and backend (Python, Django, Java, SQL, MongoDB, MERN stack implied), with projects demonstrating system development capabilities.",
+        "matchingSkills": [
+          "React",
+          "Django",
+          "Python",
+          "Java",
+          "SQL",
+          "MongoDB",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "MERN",
+          "Git",
+          "Github",
+          "Full Stack Development Certification"
+        ],
+        "missingSkills": [
+          "Node.js/Express.js (explicit depth)",
+          "API Design Principles (RESTful)",
+          "Authentication/Authorization",
+          "Cloud Deployment (e.g., AWS, GCP)",
+          "Docker/Containerization"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Junior Python Developer",
+        "matchScore": 65,
+        "whyFits": "Proficiency in Python, experience with Django framework, and a certification in Defensive Python indicate a strong foundation for Python-centric roles.",
+        "matchingSkills": [
+          "Python",
+          "Django",
+          "SQL",
+          "Defensive Python Certification"
+        ],
+        "missingSkills": [
+          "Specific Python Libraries (e.g., Flask, FastAPI)",
+          "Testing Frameworks (e.g., Pytest)",
+          "Advanced OOP Concepts",
+          "Asynchronous Programming"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Intern (Web Development/Data Analytics)",
+        "matchScore": 85,
+        "whyFits": "Currently a student with an existing web development internship and a strong academic record, making her highly suitable for further internship opportunities to gain more experience.",
+        "matchingSkills": [
+          "All listed technical and soft skills",
+          "Academic record",
+          "Codesoft Internship"
+        ],
+        "missingSkills": [
+          "N/A (Internships are for learning)"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Associate Software Engineer",
+        "matchScore": 65,
+        "whyFits": "Possesses multiple programming languages (C, Java, Python, SQL), project experience, and an engineering degree, providing a broad base for general software development.",
+        "matchingSkills": [
+          "C",
+          "Java",
+          "Python",
+          "SQL",
+          "Git",
+          "Github",
+          "Problem-solving"
+        ],
+        "missingSkills": [
+          "Data Structures and Algorithms (explicit practice)",
+          "System Design Fundamentals",
+          "Object-Oriented Design Patterns",
+          "Testing Methodologies"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "SQL Developer",
+        "matchScore": 60,
+        "whyFits": "Strong foundation in SQL and experience with MySQL and MongoDB databases, making her capable of database querying, management, and basic design.",
+        "matchingSkills": [
+          "SQL",
+          "MySQL",
+          "MongoDB",
+          "Data Analysis",
+          "Analytical"
+        ],
+        "missingSkills": [
+          "Advanced SQL (stored procedures, triggers, optimization)",
+          "Database Administration",
+          "Data Modeling (ERD)",
+          "Performance Tuning"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Junior Java Developer",
+        "matchScore": 60,
+        "whyFits": "Listed Java as a programming language, indicating foundational knowledge to pursue Java-specific development roles.",
+        "matchingSkills": [
+          "Java",
+          "SQL",
+          "Problem-solving"
+        ],
+        "missingSkills": [
+          "Java Frameworks (e.g., Spring Boot)",
+          "Unit Testing (e.g., JUnit)",
+          "API Development with Java",
+          "Maven/Gradle"
+        ],
+        "difficultyLevel": "Beginner"
+      },
+      {
+        "role": "Entry-Level Blockchain Developer",
+        "matchScore": 50,
+        "whyFits": "Demonstrated interest and a major project involving blockchain technology and facial authentication, indicating a foundational understanding.",
+        "matchingSkills": [
+          "Blockchain",
+          "Facial Authentication",
+          "Python (potential smart contract language)"
+        ],
+        "missingSkills": [
+          "Specific Blockchain Platforms (e.g., Ethereum, Solana)",
+          "Smart Contract Languages (e.g., Solidity)",
+          "Cryptography Fundamentals",
+          "Decentralized Application (dApp) Development"
+        ],
+        "difficultyLevel": "Beginner"
+      }
+    ],
+    "atsAnalysis": {
+      "atsScore": 60,
+      "missingKeywords": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Flask",
+        "REST API",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "Unit Testing",
+        "Redux",
+        "TypeScript",
+        "Data Warehousing",
+        "Statistical Analysis"
+      ],
+      "formattingIssues": [
+        "Lack of clear, detailed bullet points for projects and experience with quantifiable achievements.",
+        "Internship entry lacks specific dates and detailed responsibilities/outcomes.",
+        "Technologies used in projects are not explicitly listed.",
+        "The summary is quite generic before stating a specific role interest.",
+        "Education dates for B.E. should ideally specify 'Expected Graduation: 2026' for clarity."
+      ],
+      "contentQualityScore": 55,
+      "improvementSuggestions": [
+        "Quantify achievements in project descriptions using metrics, numbers, and percentages (e.g., 'optimized collection routes by X%', 'improved efficiency by Y%').",
+        "Start bullet points with strong action verbs (e.g., 'Developed,' 'Implemented,' 'Analyzed,' 'Designed').",
+        "Expand on the 'Codesoft Internship' with specific tasks, technologies used, and any impactful contributions.",
+        "Explicitly list the technologies/tools used in each project (e.g., 'Developed using Python, Django, PostgreSQL').",
+        "Tailor the summary further to specific job applications, highlighting most relevant skills and aspirations.",
+        "Consider adding a dedicated 'Key Projects' or 'Experience' section with consistent formatting."
+      ]
+    },
+    "interviewReadiness": {
+      "technicalReadiness": 60,
+      "communicationReadiness": 70,
+      "projectReadiness": 50,
+      "overallScore": 60,
+      "explanation": "Sanjana possesses a solid academic background and a commendable foundation in both data analysis and web development, supported by relevant certifications and projects. Her analytical and problem-solving skills are evident. However, for interviews, there's a need to deepen technical explanations of projects (architecture, challenges, specific technologies, design choices) and articulate quantifiable impacts. Gaps exist in advanced cloud deployment, DevOps, and more complex data science algorithms. Practicing the STAR method for behavioral questions and explaining technical concepts clearly will significantly boost readiness."
+    },
+    "personalizedInterviewPrep": [
+      {
+        "role": "Junior Data Analyst",
+        "coreTopics": [
+          "Advanced SQL (Window functions, CTEs, subqueries, optimization)",
+          "Python for Data Analysis (Pandas, NumPy, Matplotlib, Seaborn)",
+          "Statistical Fundamentals (Descriptive vs. Inferential, Hypothesis Testing)",
+          "Data Cleaning & Preprocessing Techniques",
+          "Data Visualization Best Practices (PowerBI, Tableau)",
+          "Excel for Data Analysis (Pivot tables, VLOOKUP, data validation)",
+          "Introduction to A/B Testing"
+        ],
+        "interviewQuestions": [
+          {
+            "question": "Describe a challenging data analysis project you worked on. How did you approach it, and what were the key insights?",
+            "sampleAnswer": "In my Smart Waste Management project, a challenge was integrating disparate data sources for real-time tracking. I used Python with Pandas for data cleaning and SQL for querying the GPS data. The key insight was identifying optimal routes that could reduce fuel consumption by X% by analyzing traffic patterns and waste fill levels, leading to a projected Y% increase in operational efficiency. I'd structure the answer using the STAR method."
+          },
+          {
+            "question": "How do you ensure data quality and integrity in your analysis?",
+            "sampleAnswer": "I follow a multi-step process for data quality. First, I perform initial profiling to understand the data's structure and identify anomalies. Then, I use Python (Pandas) for cleaning, handling missing values (imputation, removal), standardizing formats, and detecting outliers. I validate data against business rules and cross-reference with other reliable sources where possible. Regular checks and documentation are crucial."
+          },
+          {
+            "question": "Explain a time you used data visualization to communicate a complex idea. What tools did you use?",
+            "sampleAnswer": "For the Smart Waste Management System, visualizing the real-time vehicle locations and optimized routes was critical. I used a mapping library (e.g., Leaflet.js or Google Maps API, if applicable) on the frontend to display this. For presenting the efficiency gains, I created interactive dashboards in PowerBI/Tableau showing historical route data, collection times, and the impact of route optimization, which clearly illustrated the efficiency improvements to stakeholders."
+          }
+        ],
+        "codingProblems": [
+          {
+            "problem": "Given a dataset of customer orders, write a SQL query to find the top 5 customers by total order value in the last quarter.",
+            "solution": "Use `SUM()` with `GROUP BY` customer, filter by date using `WHERE`, and `ORDER BY` total value `DESC` with `LIMIT 5`. Consider handling NULLs or specific date formats."
+          },
+          {
+            "problem": "Write a Python script using Pandas to read a CSV file, handle missing values (e.g., fill with median), calculate the average of a specific column, and export the cleaned data to a new CSV.",
+            "solution": "Use `pd.read_csv()`, `df.isnull().sum()` to check missing values, `df['column'].fillna(df['column'].median())`, `df['column'].mean()`, and `df.to_csv()`."
+          }
+        ],
+        "projectQuestions": [
+          "In your Smart Waste Management System, what kind of data did you collect, and how did you process it for route optimization?",
+          "For your Blockchain E-Voting System, how would you collect and analyze voter turnout data securely while maintaining anonymity?",
+          "What specific data analysis techniques did you employ in your projects, and what insights did they provide?"
+        ],
+        "hrQuestions": [
+          "What motivated you to pursue a career in Data Analysis?",
+          "How do you stay updated with the latest trends and tools in the data science field?",
+          "Describe a situation where you had to explain complex data findings to a non-technical audience."
+        ],
+        "systemDesignQuestions": [
+          "Design a basic system to collect and store sensor data from smart bins, ready for analysis."
+        ],
+        "mockInterviewChecklist": [
+          "Communicate your thought process clearly and step-by-step.",
+          "Ask clarifying questions before starting to solve a problem.",
+          "Demonstrate problem-solving methodology (understand, plan, execute, review).",
+          "Explain trade-offs and alternative approaches for technical solutions.",
+          "Practice articulating quantifiable impacts of your work using the STAR method."
+        ]
+      },
+      {
+        "role": "Junior Web Developer (Frontend Focus)",
+        "coreTopics": [
+          "HTML5 Semantic Elements, Accessibility (ARIA)",
+          "CSS3 (Flexbox, Grid, Responsive Design, Animations)",
+          "JavaScript (ES6+, Asynchronous JS, DOM Manipulation, Event Loop, Closures)",
+          "React.js (Components, Props, State, Hooks, Context API, React Router, Lifecycle methods)",
+          "RESTful API Consumption (fetch API, Axios)",
+          "Browser Developer Tools for Debugging and Performance",
+          "Basic Testing (Jest/React Testing Library)"
+        ],
+        "interviewQuestions": [
+          {
+            "question": "Explain the concept of the Virtual DOM in React and why it's beneficial.",
+            "sampleAnswer": "The Virtual DOM is a lightweight copy of the actual DOM, represented as a JavaScript object. When component state changes, React first updates the Virtual DOM, then efficiently calculates the minimal differences between the new and previous Virtual DOM states ('diffing' algorithm). Only these specific changes are then applied to the real DOM. This process is beneficial because direct manipulation of the real DOM is slow and resource-intensive, whereas the Virtual DOM allows for much faster updates and improved performance."
+          },
+          {
+            "question": "How do you ensure a web application is responsive and works well across different devices?",
+            "sampleAnswer": "To ensure responsiveness, I primarily use CSS Media Queries to apply different styles based on screen size, orientation, or resolution. I also heavily rely on Flexbox and CSS Grid for flexible and adaptable layouts. Mobile-first design principles are crucial, starting with styles for smaller screens and progressively enhancing for larger ones. Using relative units like percentages, `em`, `rem`, and `vw/vh` for dimensions and font sizes, along with viewport meta tags, helps ensure proper scaling and display."
+          },
+          {
+            "question": "Describe how you would debug a frontend issue where a component isn't rendering correctly after a state update.",
+            "sampleAnswer": "I'd start by using the browser's developer tools. First, I'd check the console for any errors or warnings. Then, I'd use the React DevTools extension to inspect the component's props and state to verify they are receiving the expected data. I'd set breakpoints in the component's render method or `useEffect` hooks to step through the code and see how state changes. I'd also check the network tab to ensure API calls are returning correctly and data formats are as expected. Finally, I'd isolate the component and use a tool like Storybook or simple test cases to replicate the issue."
+          }
+        ],
+        "codingProblems": [
+          {
+            "problem": "Create a simple React functional component that fetches a list of items from a public API (e.g., JSONPlaceholder) and displays them in an unordered list.",
+            "solution": "Use `useState` for the list of items and a loading state, and `useEffect` with `fetch` or `axios` to make the API call. Handle loading and error states, and map over the items to render them."
+          },
+          {
+            "problem": "Implement a 'toggle theme' button using plain JavaScript that switches between light and dark modes by changing CSS classes on the `<body>` element.",
+            "solution": "Add an event listener to the button. In the handler, use `document.body.classList.toggle('dark-mode')` and update button text accordingly. Define corresponding CSS rules for `body` and `body.dark-mode`."
+          }
+        ],
+        "projectQuestions": [
+          "In your Smart Waste Management System, how did you handle the real-time display of vehicle locations on the map using frontend technologies?",
+          "What UI/UX considerations did you have for the facial authentication process in your E-Voting System?",
+          "Describe a challenge you faced with frontend rendering or state management in one of your projects and how you resolved it."
+        ],
+        "hrQuestions": [
+          "What excites you most about frontend development?",
+          "How do you keep up with the rapidly evolving frontend ecosystem?",
+          "Describe your process for turning a design mock-up into a functional web page."
+        ],
+        "systemDesignQuestions": [
+          "Design the frontend architecture for a simple task management application with a list of tasks and an 'add new task' form."
+        ],
+        "mockInterviewChecklist": [
+          "Explain your choice of tools/libraries.",
+          "Discuss potential performance bottlenecks and how to address them.",
+          "Demonstrate knowledge of modern JavaScript features.",
+          "Write clean, well-structured, and readable code.",
+          "Consider edge cases and error handling in your solutions."
+        ]
+      },
+      {
+        "role": "Junior Full Stack Developer",
+        "coreTopics": [
+          "All Frontend Topics (React, HTML, CSS, JavaScript)",
+          "Backend Frameworks (Django fundamentals, Node.js/Express.js routing, middleware, API design)",
+          "Database Interaction (ORM basics, SQL vs NoSQL considerations, MySQL, MongoDB)",
+          "RESTful API Design Principles (HTTP methods, status codes, idempotency)",
+          "Authentication & Authorization (JWT, Session-based auth)",
+          "Basic Deployment (Heroku, Netlify, Render, basic Nginx/Apache concepts)",
+          "Version Control (Advanced Git commands, branching strategies)",
+          "Basic Security Practices (OWASP Top 10, sanitization)"
+        ],
+        "interviewQuestions": [
+          {
+            "question": "Explain the full flow of a web request from a client to your server and back, touching on both frontend and backend aspects.",
+            "sampleAnswer": "When a user interacts with the frontend (e.g., clicks a button), JavaScript sends an HTTP request (GET/POST) to a backend endpoint. This request goes through the internet, hits a load balancer/proxy, and then reaches the web server. The server routes it to the correct handler (e.g., a Django view or Express route). The handler processes the request, potentially interacting with a database (e.g., fetching data from MySQL via an ORM). The backend then constructs an HTTP response (with data, status code) and sends it back to the client. The frontend receives this response and updates the UI accordingly (e.g., rendering new data in React)."
+          },
+          {
+            "question": "What are the key differences between relational (like MySQL) and NoSQL (like MongoDB) databases, and when would you choose one over the other?",
+            "sampleAnswer": "Relational databases are structured with tables, rows, and columns, enforcing a strict schema. They use SQL for querying and are excellent for complex queries, transactions, and maintaining data integrity (ACID properties). I'd choose MySQL for applications requiring strong data consistency, complex relationships, and where data structure is well-defined (e.g., financial systems, e-commerce orders). NoSQL databases, like MongoDB, are schema-less or flexible-schema, storing data in document-oriented, key-value, or graph formats. They offer high scalability and flexibility for rapidly changing data or large volumes of unstructured data. I'd choose MongoDB for applications needing high throughput, rapid iteration, and flexible data models (e.g., user profiles, content management, real-time analytics)."
+          },
+          {
+            "question": "How do you handle authentication and authorization in a full-stack application?",
+            "sampleAnswer": "For authentication, I'd typically use either session-based authentication (where the server creates and manages sessions after login) or token-based authentication like JWT (JSON Web Tokens). With JWTs, after a user logs in, the server sends a token to the client, which stores it (e.g., in local storage) and sends it with subsequent requests in the Authorization header. For authorization, once a user is authenticated, their role or permissions are determined. On the backend, I'd implement middleware or decorators (e.g., in Django or Express) to check if the authenticated user has the necessary permissions to access a specific route or resource before processing the request."
+          }
+        ],
+        "codingProblems": [
+          {
+            "problem": "Build a simple REST API endpoint using Python (with Flask/Django) or Node.js (with Express) that allows users to create and retrieve a list of 'todos'. Store data in an in-memory array or a simple file.",
+            "solution": "Define routes for `GET /todos` and `POST /todos`. Implement a function to handle each route. For `GET`, return the list. For `POST`, parse the request body to get the new todo item, add it to the list, and return the new item with a 201 status. Focus on proper HTTP methods and status codes."
+          },
+          {
+            "problem": "Extend the previous React frontend to interact with the 'todo' API, allowing users to add new todos via an input field and display the list of todos retrieved from the API.",
+            "solution": "Use `useState` for the todo list and new todo input. Implement `useEffect` to fetch todos on component mount. Create an `onSubmit` handler for the form that sends a POST request to the backend API and then updates the local state with the new todo."
+          }
+        ],
+        "projectQuestions": [
+          "Describe the overall architecture of your Blockchain E-Voting System. How do the frontend, backend, and blockchain components interact?",
+          "What database did you choose for your Smart Waste Management System, and what were the reasons behind that choice?",
+          "How would you scale your projects if they needed to handle a million users simultaneously?"
+        ],
+        "hrQuestions": [
+          "Are you more passionate about frontend or backend development, and why?",
+          "Describe a complex bug you debugged across the full stack.",
+          "How do you approach learning a new framework or technology for a project?"
+        ],
+        "systemDesignQuestions": [
+          "Design a simple URL shortener service. Discuss its components (frontend, backend, database), how it would handle redirects, and potential scaling challenges."
+        ],
+        "mockInterviewChecklist": [
+          "Demonstrate an understanding of both client-side and server-side interactions.",
+          "Discuss trade-offs in design decisions (e.g., database choice, authentication method).",
+          "Consider security implications in your solutions.",
+          "Be prepared to explain common web protocols and concepts (HTTP, REST).",
+          "Show enthusiasm for building end-to-end solutions."
+        ]
+      }
+    ],
+    "skillGapAnalysis": [
+      {
+        "skill": "Advanced SQL (Optimization, Stored Procedures)",
+        "present": true,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "Python Libraries (Pandas, NumPy, Scikit-learn)",
+        "present": true,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "Machine Learning Algorithms",
+        "present": false,
+        "required": true,
+        "priority": "Medium"
+      },
+      {
+        "skill": "Cloud Deployment (AWS/Azure/GCP Services)",
+        "present": false,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "Docker/Containerization",
+        "present": false,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "CI/CD (Jenkins, GitHub Actions)",
+        "present": false,
+        "required": true,
+        "priority": "Medium"
+      },
+      {
+        "skill": "Advanced JavaScript (Testing, Performance, Async/Await Depth)",
+        "present": true,
+        "required": true,
+        "priority": "Medium"
+      },
+      {
+        "skill": "React State Management (Redux/Zustand/Jotai)",
+        "present": false,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "RESTful API Design Principles",
+        "present": true,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "Data Structures & Algorithms (Interview Prep)",
+        "present": true,
+        "required": true,
+        "priority": "High"
+      },
+      {
+        "skill": "System Design Fundamentals",
+        "present": false,
+        "required": true,
+        "priority": "Medium"
+      },
+      {
+        "skill": "Testing Frameworks (Jest, Pytest, JUnit)",
+        "present": false,
+        "required": true,
+        "priority": "Medium"
+      },
+      {
+        "skill": "Data Warehousing/ETL Concepts",
+        "present": false,
+        "required": true,
+        "priority": "Medium"
+      }
+    ],
+    "learningRoadmap": {
+      "plan30Day": {
+        "topics": [
+          "Deepen SQL: Advanced queries, performance tuning, window functions",
+          "Python for Data Analysis: Pandas, NumPy essentials",
+          "React: Advanced Hooks (useReducer, custom hooks), Context API, React Router",
+          "Node.js/Express.js: Basic API creation, middleware, routing"
+        ],
+        "resources": [
+          "SQLZoo (advanced problems), LeetCode (easy/medium SQL)",
+          "DataCamp/Coursera 'Python for Data Science' tracks",
+          "React Official Docs, Kent C. Dodds' Epic React",
+          "Express.js Official Docs, Traversy Media YouTube tutorials"
+        ],
+        "projects": [
+          "Perform in-depth analysis on a public dataset (e.g., Kaggle) using Pandas/NumPy, generating visualizations and insights.",
+          "Build a multi-page React application with React Router and Context API for state management.",
+          "Create a simple REST API with Node.js/Express.js and integrate it with a non-relational database (e.g., MongoDB)."
+        ],
+        "milestones": [
+          "Complete 15-20 advanced SQL problems.",
+          "Develop 2 substantial data analysis notebooks/reports.",
+          "Create one full-stack (React/Express/MongoDB) CRUD application."
+        ]
+      },
+      "plan60Day": {
+        "topics": [
+          "Introduction to Machine Learning: Scikit-learn (Linear Regression, Classification basics)",
+          "Django REST Framework: Serializers, Views, Routers, Authentication",
+          "Docker: Containerization basics, Dockerizing a simple web app",
+          "Cloud Fundamentals: GCP/AWS Free Tier (VMs, basic databases, storage buckets)"
+        ],
+        "resources": [
+          "Kaggle tutorials, 'Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow' (Part 1)",
+          "Django REST Framework Official Docs, tutorials on building REST APIs with Django",
+          "Docker 'Get Started' Guide, freeCodeCamp Docker tutorials",
+          "Google Cloud/AWS 'Getting Started' documentation"
+        ],
+        "projects": [
+          "Implement a basic machine learning model (e.g., sentiment analysis, house price prediction) on a real dataset.",
+          "Build a robust REST API using Django REST Framework with user authentication and database integration.",
+          "Dockerize your full-stack application and deploy it to a basic cloud instance (e.g., GCP Compute Engine, AWS EC2)."
+        ],
+        "milestones": [
+          "Successfully build and evaluate one ML model.",
+          "Develop a fully functional REST API with Django.",
+          "Deploy a Dockerized application to the cloud."
+        ]
+      },
+      "plan90Day": {
+        "topics": [
+          "Advanced Data Analysis: A/B testing, Time Series Analysis basics",
+          "System Design: Scalability, Microservices vs Monolith, Load Balancing, Caching",
+          "CI/CD: GitHub Actions for automated testing and deployment",
+          "Testing: Unit testing with Jest (for React), Pytest (for Python)",
+          "Blockchain: Deeper dive into smart contract concepts and dApp development"
+        ],
+        "resources": [
+          "'Designing Data-Intensive Applications' (selected chapters), Exponent System Design lessons",
+          "GitHub Actions Documentation, 'The Pragmatic Programmer'",
+          "Jest/Pytest Official Documentation",
+          "Solidity Docs, Web3.js tutorials"
+        ],
+        "projects": [
+          "Implement CI/CD pipeline for your full-stack application, ensuring automated testing and deployment on commit.",
+          "Build a comprehensive data pipeline project: ingest data, clean, analyze, visualize, and generate automated reports.",
+          "Create a simple decentralized application (dApp) using basic smart contracts on a testnet, showcasing your blockchain interest."
+        ],
+        "milestones": [
+          "Set up production-ready CI/CD for a personal project.",
+          "Complete a major end-to-end project integrating multiple new skills (ML, cloud, full stack).",
+          "Actively participate in mock interviews and technical discussions."
+        ]
+      }
+    },
+    "careerRecommendations": {
+      "bestEntryLevelRole": {
+        "role": "Junior Data Analyst",
+        "reasoning": "Your resume explicitly states this interest and showcases a strong foundation in Python, SQL, Excel, and relevant visualization tools (PowerBI, Tableau), making it your most direct and well-aligned entry point."
+      },
+      "bestLongTermRole": {
+        "role": "Data Scientist / Full Stack AI Engineer",
+        "reasoning": "Leveraging your strong analytical skills and growing web development expertise, adding advanced Machine Learning and AI capabilities would position you for highly impactful and innovative roles with significant growth potential, integrating data-driven insights into practical applications."
+      },
+      "fastestJobOpportunity": {
+        "role": "Junior Data Analyst / Web Development Intern",
+        "reasoning": "Your current skillset is most immediately applicable to entry-level Data Analyst roles. Additionally, your academic status and existing Codesoft internship make you an excellent candidate for further internships in either data analytics or web development, which are often faster to secure."
+      },
+      "highestSalaryPotentialRole": {
+        "role": "Machine Learning Engineer / Senior Full Stack Engineer with Cloud Expertise",
+        "reasoning": "Combining your data background with advanced Machine Learning skills, or evolving into a Senior Full Stack Engineer with deep expertise in cloud platforms (AWS/GCP), DevOps, and scalable architecture, represents pathways to significantly higher earning potential due to the high demand for these specialized skills."
+      }
+    },
+    "finalReport": {
+      "overallEmployabilityScore": 65,
+      "interviewReadinessScore": 60,
+      "atsScore": 60,
+      "topSuitableRole": "Junior Data Analyst",
+      "top3CareerPaths": [
+        "Data Analyst -> Data Scientist",
+        "Full Stack Developer",
+        "Business Intelligence Developer"
+      ],
+      "missingCriticalSkills": [
+        "Quantifiable project outcomes",
+        "Advanced Python data science libraries (Pandas, Scikit-learn, NumPy for depth)",
+        "Hands-on cloud deployment experience (e.g., deploying a full-stack app to GCP/AWS)",
+        "Docker/Containerization",
+        "Advanced SQL (optimization, complex queries)",
+        "Structured demonstration of Data Structures & Algorithms knowledge."
+      ],
+      "recommendedNextProject": "Build a comprehensive End-to-End Data Analysis Portfolio Project: Source a real-world dataset (e.g., from Kaggle or public APIs), perform extensive data cleaning and preprocessing with Python (Pandas), conduct statistical analysis and generate actionable insights using NumPy/SciPy, create interactive dashboards/reports with PowerBI/Tableau, and present findings clearly. Alternatively, for a full-stack approach, build a user-authentication enabled full-stack web application (React + Django/Express) with robust CRUD operations, deployed to a cloud platform with Docker, demonstrating CI/CD.",
+      "recommendedCertifications": [
+        "Microsoft Certified: Power BI Data Analyst Associate",
+        "Google Cloud Certified Associate Cloud Engineer",
+        "Python Institute Certified Associate in Python Programming (PCAP)",
+        "AWS Certified Cloud Practitioner (to broaden cloud exposure)"
+      ],
+      "estimatedTimeToJobReady": "3-6 months (with dedicated learning, project building, and interview practice, especially focusing on quantifying project impact and deepening technical understanding and practical application of skills)."
+    }
+  }
+}
